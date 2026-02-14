@@ -1,0 +1,53 @@
+﻿@model EmployeeViewModel
+
+@{
+    var department = ViewData["department"] as Department;
+    var imageName = string.IsNullOrEmpty(Model.ImageName)
+        ? "default.png"
+        : Model.ImageName;
+}
+
+<section class="row">
+    <div class="form-group col-12 text-center text-md-start">
+            <img src="~/files/images/@imageName"
+                 alt="@Model.Name"
+                 class="img-thumbnail"
+                 style="width:140px; height:140px; object-fit:cover;"   />
+    </div>
+    <div class="form-group col-12 col-md-6">
+        <label asp-for="Name" class="col-form-label"></label>
+        <input asp-for="Name" class="form-control" readonly />
+    </div>
+    <div class="form-group col-12 col-md-6">
+        <label asp-for="Age" class="col-form-label"></label>
+        <input asp-for="Age" class="form-control" readonly />
+    </div>
+    <div class="form-group col-12 col-md-6">
+        <label asp-for="Address" class="col-form-label"></label>
+        <input asp-for="Address" class="form-control" readonly />
+    </div>
+    <div class="form-group col-12 col-md-6">
+        <label asp-for="Email" class="col-form-label"></label>
+        <input asp-for="Email" class="form-control" readonly />
+    </div>
+    <div class="form-group col-12 col-md-6">
+        <label asp-for="Phone" class="col-form-label"></label>
+        <input asp-for="Phone" class="form-control" readonly />
+    </div>
+    <div class="form-group col-12 col-md-6">
+        <label asp-for="Salary" class="col-form-label"></label>
+        <input asp-for="Salary" class="form-control" readonly />
+    </div>
+    <div class="form-group col-12 col-md-6">
+        <label asp-for="HiringDate" class="col-form-label"></label>
+        <input asp-for="HiringDate" class="form-control" readonly />
+    </div>
+    <div class="form-group col-12 col-md-6">
+        <label asp-for="@department.Name" class="col-form-label">Department</label>
+        <input asp-for="@department.Name" class="form-control" readonly />
+    </div>
+    <div class="form-group col-12 col-md-6">
+        <label asp-for="IsActive" class="col-form-label"></label>
+        <input asp-for="IsActive" class="form-check" readonly />
+    </div>
+</section>

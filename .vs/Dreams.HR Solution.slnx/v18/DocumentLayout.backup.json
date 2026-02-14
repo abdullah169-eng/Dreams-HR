@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Courses\\Route-Backend\\07 ASP.Net Core\\My Work\\Dreams.HR Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{167A2BE3-7341-D597-258B-D1C4E8013977}|Dreams.HR.DAL\\Dreams.HR.DAL.csproj|d:\\courses\\route-backend\\07 asp.net core\\my work\\dreams.hr solution\\dreams.hr.dal\\data\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{167A2BE3-7341-D597-258B-D1C4E8013977}|Dreams.HR.DAL\\Dreams.HR.DAL.csproj|solutionrelative:dreams.hr.dal\\data\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Courses\\Route-Backend\\07 ASP.Net Core\\My Work\\Dreams.HR Solution\\Dreams.HR.DAL\\Data\\Contexts\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Dreams.HR.DAL\\Data\\Contexts\\AppDbContext.cs",
+              "ToolTip": "D:\\Courses\\Route-Backend\\07 ASP.Net Core\\My Work\\Dreams.HR Solution\\Dreams.HR.DAL\\Data\\Contexts\\AppDbContext.cs",
+              "RelativeToolTip": "Dreams.HR.DAL\\Data\\Contexts\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T13:00:02.643Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

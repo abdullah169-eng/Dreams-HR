@@ -1,0 +1,14 @@
+﻿@model Department
+@{
+    ViewData["Title"] = "Create";
+}
+
+<partial name="TitlePartialView" model="@("Add Department")" />
+
+<form asp-action="Create">
+    <partial name="PartialViews/AddUpdDeptPartial" model="@Model"/>
+    <div class="mt-3">
+        <input type="submit" value="Add" class="btn btn-dark px-4" />
+        <a asp-action="Index" class="btn btn-light border border-black">Cancel</a>
+    </div>
+</form>

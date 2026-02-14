@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Dreams.HR.BLL/Dreams.HR.BLL.csproj" />
+  <Project Path="Dreams.HR.DAL/Dreams.HR.DAL.csproj" />
+  <Project Path="Dreams.HR.PL/Dreams.HR.PL.csproj" />
+</Solution>

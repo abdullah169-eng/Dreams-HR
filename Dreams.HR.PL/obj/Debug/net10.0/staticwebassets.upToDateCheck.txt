@@ -1,0 +1,130 @@
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\jquery\dist\jquery.slim.min.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\jquery\LICENSE.txt
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\favicon.ico
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\jquery-validation\LICENSE.md
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\jquery\dist\jquery.min.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\jquery\dist\jquery.min.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\jquery\dist\jquery.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\css\site.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\js\site.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\jquery\dist\jquery.slim.min.map
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\jquery-validation\dist\additional-methods.js
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\files\images\030910fd-1d54-4852-a28e-03569a9d4f89person1.webp
+wwwroot\files\images\Dreams.jpg
+wwwroot\files\images\b74174a4-8570-4a27-874a-8a725e404f87person2.jpg
+wwwroot\files\images\default.png
+wwwroot\files\images\welcome-bg.jpg
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map

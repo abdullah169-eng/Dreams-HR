@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dreams.HR Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{167A2BE3-7341-D597-258B-D1C4E8013977}|Dreams.HR.DAL\\Dreams.HR.DAL.csproj|d:\\dreams.hr solution\\dreams.hr.dal\\data\\appdbseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{167A2BE3-7341-D597-258B-D1C4E8013977}|Dreams.HR.DAL\\Dreams.HR.DAL.csproj|solutionrelative:dreams.hr.dal\\data\\appdbseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89699707-CD5D-20F7-4670-FD894E947733}|Dreams.HR.PL\\Dreams.HR.PL.csproj|d:\\dreams.hr solution\\dreams.hr.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89699707-CD5D-20F7-4670-FD894E947733}|Dreams.HR.PL\\Dreams.HR.PL.csproj|solutionrelative:dreams.hr.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbSeed.cs",
+              "DocumentMoniker": "D:\\Dreams.HR Solution\\Dreams.HR.DAL\\Data\\AppDbSeed.cs",
+              "RelativeDocumentMoniker": "Dreams.HR.DAL\\Data\\AppDbSeed.cs",
+              "ToolTip": "D:\\Dreams.HR Solution\\Dreams.HR.DAL\\Data\\AppDbSeed.cs",
+              "RelativeToolTip": "Dreams.HR.DAL\\Data\\AppDbSeed.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwCYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:18:09.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Dreams.HR Solution\\Dreams.HR.PL\\Program.cs",
+              "RelativeDocumentMoniker": "Dreams.HR.PL\\Program.cs",
+              "ToolTip": "D:\\Dreams.HR Solution\\Dreams.HR.PL\\Program.cs",
+              "RelativeToolTip": "Dreams.HR.PL\\Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAiwD4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T08:43:35.866Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

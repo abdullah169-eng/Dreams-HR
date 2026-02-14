@@ -1,0 +1,37 @@
+﻿@{
+    ViewData["Title"] = "AccessDenied";
+    // Layout = "~/Views/Shared/_Layout.cshtml";
+    Layout = "";
+}
+
+@{
+    ViewData["Title"] = "AccessDenied";
+    Layout = "";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Access Denied</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+</head>
+<body class="bg-dark">
+    <div class="position-absolute top-50 start-50 translate-middle w-100 px-3" style="max-width:720px;">
+        <div class="card border-0 shadow-lg px-3">
+            <div class="card-body p-4 text-center">
+                <partial name="TitlePartialView" model="@("Access Denied")" />
+                <p class="fs-5 text-muted">You don't have permission to view this page.</p>
+
+                <div class="d-flex justify-content-center">
+                    <a asp-controller="Home" asp-action="Index"
+                       class="btn btn-dark btn-lg rounded-3 px-4 mb-4">
+                        Go To Dreams Home Page
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

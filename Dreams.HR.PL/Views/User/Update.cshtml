@@ -1,0 +1,23 @@
+﻿@model UserViewModel
+@{
+    ViewData["Title"] = "Update";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<partial name="TitlePartialView" model="@("Edit User")" />
+
+<form asp-action="Update" enctype="multipart/form-data">
+    <div asp-validation-summary="ModelOnly" class="alert alert-danger p-0 pt-3 d-flex justify-content-center"></div>
+
+    <partial name="PartialViews/AddUpdUserPartial" model="@Model" />
+    <div class="mt-3">
+        <input type="submit" value="Save" class="btn btn-success px-4" />
+        <a asp-action="Index" class="btn btn-light border border-black">Cancel</a>
+    </div>
+</form>
+
+@section Validation {
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"></script>
+}
+

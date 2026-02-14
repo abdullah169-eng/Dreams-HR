@@ -1,0 +1,36 @@
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.DAL\bin\Debug\net10.0\Dreams.HR.DAL.deps.json
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.DAL\bin\Debug\net10.0\Dreams.HR.DAL.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.DAL\bin\Debug\net10.0\Dreams.HR.DAL.pdb
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.csproj.AssemblyReference.cache
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.AssemblyInfoInputs.cache
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.AssemblyInfo.cs
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.csproj.CoreCompileInputs.cache
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\refint\Dreams.HR.DAL.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.pdb
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\ref\Dreams.HR.DAL.dll
+D:\Dreams.HR Solution\Dreams.HR.DAL\bin\Debug\net10.0\Dreams.HR.DAL.deps.json
+D:\Dreams.HR Solution\Dreams.HR.DAL\bin\Debug\net10.0\Dreams.HR.DAL.dll
+D:\Dreams.HR Solution\Dreams.HR.DAL\bin\Debug\net10.0\Dreams.HR.DAL.pdb
+D:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.csproj.AssemblyReference.cache
+D:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.AssemblyInfoInputs.cache
+D:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.AssemblyInfo.cs
+D:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.csproj.CoreCompileInputs.cache
+D:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.dll
+D:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\refint\Dreams.HR.DAL.dll
+D:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.pdb
+D:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\ref\Dreams.HR.DAL.dll
+E:\Dreams.HR Solution\Dreams.HR.DAL\bin\Debug\net10.0\Dreams.HR.DAL.deps.json
+E:\Dreams.HR Solution\Dreams.HR.DAL\bin\Debug\net10.0\Dreams.HR.DAL.dll
+E:\Dreams.HR Solution\Dreams.HR.DAL\bin\Debug\net10.0\Dreams.HR.DAL.pdb
+E:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.csproj.AssemblyReference.cache
+E:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.GeneratedMSBuildEditorConfig.editorconfig
+E:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.AssemblyInfoInputs.cache
+E:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.AssemblyInfo.cs
+E:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.csproj.CoreCompileInputs.cache
+E:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.dll
+E:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\refint\Dreams.HR.DAL.dll
+E:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\Dreams.HR.DAL.pdb
+E:\Dreams.HR Solution\Dreams.HR.DAL\obj\Debug\net10.0\ref\Dreams.HR.DAL.dll

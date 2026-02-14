@@ -1,0 +1,1059 @@
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.csproj.AssemblyReference.cache
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.AssemblyInfoInputs.cache
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.AssemblyInfo.cs
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.csproj.CoreCompileInputs.cache
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.MvcApplicationPartsAssemblyInfo.cache
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.RazorAssemblyInfo.cache
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.RazorAssemblyInfo.cs
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\appsettings.Development.json
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\appsettings.json
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.staticwebassets.runtime.json
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.staticwebassets.endpoints.json
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.exe
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.deps.json
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.runtimeconfig.json
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.pdb
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\AutoMapper.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Azure.Core.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Azure.Identity.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Humanizer.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Build.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Features.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Razor.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.DiaSymReader.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\dotnet-aspnet-codegenerator-design.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Common.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Configuration.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.DependencyResolver.Core.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Frameworks.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.LibraryModel.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Packaging.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.ProjectModel.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Protocol.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Versioning.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.ClientModel.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.CodeDom.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Formats.Nrbf.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Memory.Data.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Resources.Extensions.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Security.Permissions.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Windows.Extensions.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\af\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ar\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\az\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\bg\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\bn-BD\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\da\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\el\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fa\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fi-FI\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr-BE\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\he\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\hr\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\hu\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\hy\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\id\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\is\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko-KR\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ku\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\lv\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ms-MY\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\mt\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\nb\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\nb-NO\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\nl\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ro\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\sk\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\sl\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\sr\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\sr-Latn\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\sv\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\th-TH\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\uk\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\vi\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-CN\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Humanizer.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.BLL.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.DAL.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.BLL.pdb
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.DAL.pdb
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\scopedcss\bundle\Dreams.HR.PL.styles.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\scopedcss\projectbundle\Dreams.HR.PL.bundle.scp.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\qxzcq425tv-{0}-b9sayid5wm-b9sayid5wm.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\ewi8r8k40s-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\slluc6s6ln-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\2mw71d75tx-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\l6onoq0ncl-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\dqe6z3x3uy-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\auq15oqkiz-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\mn7kvca6gx-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\7rulos19hz-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\w14094r8vx-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\m5utv86cte-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\gj69subd1h-{0}-ub07r2b239-ub07r2b239.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\fjslaqt0oj-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\pj4l0b31qe-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\gvr9hcq0ox-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\y6fvz8x1mr-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\ujsbbr0yx5-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\frez8vc1dp-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\57g2da6fj7-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\jtfpyjidw5-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\peebrem4xi-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\vm12i00pgk-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\itif4gucbk-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\sm2i7sf7cm-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\n6lle3ihqp-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\a5t5uif1jm-{0}-06098lyss8-06098lyss8.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\g9dn33lz96-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\0j28j87cr2-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\5fnx9zcgpp-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\qlwfky0t8k-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\dc4mj87rtf-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\h8tuh6kh2x-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\lcb2wi7mpe-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\uuwp5xmuyd-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\d04h4y0gj1-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\udxx7u3hrf-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\j7h9zm5v6f-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\fepzafqurf-{0}-493y06b0oq-493y06b0oq.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\4snckpgra4-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\o2q8we9f6o-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\bxqn9k1vap-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\l4x3o5zov8-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\29yfb5t6c5-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\8ep9ufo8w6-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\v2rnm2y2dj-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\djbtk7g46p-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\mo8yday8lj-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\0hlpzf9uvk-{0}-47otxtyo56-47otxtyo56.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\m5zbaouae1-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\3k3go9p8mk-{0}-356vix0kms-356vix0kms.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\zizdna6mw2-{0}-83jwlth58m-83jwlth58m.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\nsjua0s0ef-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\iykgcn6if3-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\16irnukk77-{0}-ag7o75518u-ag7o75518u.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\fem9nyv28i-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\nmfyatg0sg-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\kmy3t4rud7-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\ftpba891mx-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\zpb2zvfxlz-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\4vr1cygcdj-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\wdkwcwewww-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\etu8yg6sy7-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\staticwebassets.build.json
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\staticwebassets.development.json
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\swae.build.ex.cache
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.H.B9ED223C.Up2Date
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\refint\Dreams.HR.PL.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.pdb
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.genruntimeconfig.cache
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\ref\Dreams.HR.PL.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\scopedcss\Views\Shared\_AuthLayout.cshtml.rz.scp.css
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\xlmbrhy50i-{0}-wnlcgotefo-wnlcgotefo.gz
+D:\Courses\Route-Backend\07 ASP.Net Core\My Work\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\erax0edz9s-{0}-wnlcgotefo-wnlcgotefo.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\appsettings.Development.json
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\appsettings.json
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.staticwebassets.runtime.json
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.staticwebassets.endpoints.json
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.exe
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.deps.json
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.runtimeconfig.json
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.pdb
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\AutoMapper.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Azure.Core.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Azure.Identity.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Humanizer.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Build.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Features.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Razor.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.DiaSymReader.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\dotnet-aspnet-codegenerator-design.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Common.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Configuration.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.DependencyResolver.Core.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Frameworks.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.LibraryModel.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Packaging.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.ProjectModel.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Protocol.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Versioning.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.ClientModel.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.CodeDom.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Formats.Nrbf.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Memory.Data.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Resources.Extensions.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Security.Permissions.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Windows.Extensions.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\af\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ar\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\az\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\bg\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\bn-BD\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\da\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\el\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fa\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fi-FI\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr-BE\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\he\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\hr\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\hu\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\hy\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\id\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\is\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko-KR\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ku\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\lv\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ms-MY\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\mt\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\nb\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\nb-NO\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\nl\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ro\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\sk\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\sl\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\sr\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\sr-Latn\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\sv\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\th-TH\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\uk\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\vi\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-CN\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Humanizer.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.BLL.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.DAL.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.BLL.pdb
+D:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.DAL.pdb
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.csproj.AssemblyReference.cache
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.AssemblyInfoInputs.cache
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.AssemblyInfo.cs
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.csproj.CoreCompileInputs.cache
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.MvcApplicationPartsAssemblyInfo.cache
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.RazorAssemblyInfo.cache
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.RazorAssemblyInfo.cs
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\scopedcss\Views\Shared\_AuthLayout.cshtml.rz.scp.css
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\scopedcss\bundle\Dreams.HR.PL.styles.css
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\scopedcss\projectbundle\Dreams.HR.PL.bundle.scp.css
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\qxzcq425tv-{0}-b9sayid5wm-b9sayid5wm.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\ewi8r8k40s-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\slluc6s6ln-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\2mw71d75tx-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\l6onoq0ncl-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\dqe6z3x3uy-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\auq15oqkiz-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\mn7kvca6gx-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\7rulos19hz-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\w14094r8vx-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\m5utv86cte-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\gj69subd1h-{0}-ub07r2b239-ub07r2b239.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\fjslaqt0oj-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\pj4l0b31qe-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\gvr9hcq0ox-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\y6fvz8x1mr-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\ujsbbr0yx5-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\frez8vc1dp-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\57g2da6fj7-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\jtfpyjidw5-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\peebrem4xi-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\vm12i00pgk-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\itif4gucbk-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\sm2i7sf7cm-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\n6lle3ihqp-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\a5t5uif1jm-{0}-06098lyss8-06098lyss8.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\g9dn33lz96-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\0j28j87cr2-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\5fnx9zcgpp-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\qlwfky0t8k-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\dc4mj87rtf-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\h8tuh6kh2x-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\lcb2wi7mpe-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\uuwp5xmuyd-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\d04h4y0gj1-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\udxx7u3hrf-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\j7h9zm5v6f-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\fepzafqurf-{0}-493y06b0oq-493y06b0oq.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\4snckpgra4-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\o2q8we9f6o-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\bxqn9k1vap-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\l4x3o5zov8-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\29yfb5t6c5-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\8ep9ufo8w6-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\v2rnm2y2dj-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\djbtk7g46p-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\mo8yday8lj-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\0hlpzf9uvk-{0}-47otxtyo56-47otxtyo56.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\m5zbaouae1-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\3k3go9p8mk-{0}-356vix0kms-356vix0kms.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\zizdna6mw2-{0}-83jwlth58m-83jwlth58m.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\nsjua0s0ef-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\iykgcn6if3-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\16irnukk77-{0}-ag7o75518u-ag7o75518u.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\fem9nyv28i-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\nmfyatg0sg-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\kmy3t4rud7-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\ftpba891mx-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\zpb2zvfxlz-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\4vr1cygcdj-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\wdkwcwewww-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\etu8yg6sy7-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\xlmbrhy50i-{0}-wnlcgotefo-wnlcgotefo.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\erax0edz9s-{0}-wnlcgotefo-wnlcgotefo.gz
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\staticwebassets.build.json
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\staticwebassets.development.json
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\swae.build.ex.cache
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.H.B9ED223C.Up2Date
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\refint\Dreams.HR.PL.dll
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.pdb
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.genruntimeconfig.cache
+D:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\ref\Dreams.HR.PL.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\appsettings.Development.json
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\appsettings.json
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.staticwebassets.endpoints.json
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.staticwebassets.runtime.json
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.exe
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.deps.json
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.runtimeconfig.json
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.PL.pdb
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\AutoMapper.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Azure.Core.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Azure.Identity.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Humanizer.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.AspNetCore.Razor.Language.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Build.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Elfie.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Features.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Razor.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Scripting.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.DiaSymReader.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.DotNet.Scaffolding.Shared.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\dotnet-aspnet-codegenerator-design.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Mono.TextTemplating.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Newtonsoft.Json.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Common.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Configuration.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.DependencyResolver.Core.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Frameworks.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.LibraryModel.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Packaging.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.ProjectModel.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Protocol.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\NuGet.Versioning.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.ClientModel.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.CodeDom.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Composition.Convention.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Composition.Hosting.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Composition.Runtime.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Composition.TypedParts.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Formats.Nrbf.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Memory.Data.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Resources.Extensions.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Security.Permissions.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\System.Windows.Extensions.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\af\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ar\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\az\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\bg\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\bn-BD\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\da\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\el\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fa\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fi-FI\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr-BE\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\he\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\hr\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\hu\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\hy\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\id\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\is\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko-KR\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ku\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\lv\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ms-MY\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\mt\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\nb\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\nb-NO\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\nl\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ro\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\sk\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\sl\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\sr\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\sr-Latn\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\sv\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\th-TH\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\uk\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\uz-Cyrl-UZ\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\uz-Latn-UZ\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\vi\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-CN\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Humanizer.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.BLL.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.DAL.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.BLL.pdb
+E:\Dreams.HR Solution\Dreams.HR.PL\bin\Debug\net10.0\Dreams.HR.DAL.pdb
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.csproj.AssemblyReference.cache
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\rpswa.dswa.cache.json
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.GeneratedMSBuildEditorConfig.editorconfig
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.AssemblyInfoInputs.cache
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.AssemblyInfo.cs
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.csproj.CoreCompileInputs.cache
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.MvcApplicationPartsAssemblyInfo.cache
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.RazorAssemblyInfo.cache
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.RazorAssemblyInfo.cs
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\rjimswa.dswa.cache.json
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\scopedcss\Views\Shared\_AuthLayout.cshtml.rz.scp.css
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\scopedcss\bundle\Dreams.HR.PL.styles.css
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\scopedcss\projectbundle\Dreams.HR.PL.bundle.scp.css
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\qxzcq425tv-{0}-b9sayid5wm-b9sayid5wm.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\ewi8r8k40s-{0}-61n19gt1b8-61n19gt1b8.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\slluc6s6ln-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\2mw71d75tx-{0}-bqjiyaj88i-bqjiyaj88i.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\l6onoq0ncl-{0}-c2jlpeoesf-c2jlpeoesf.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\dqe6z3x3uy-{0}-erw9l3u2r3-erw9l3u2r3.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\auq15oqkiz-{0}-aexeepp0ev-aexeepp0ev.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\mn7kvca6gx-{0}-d7shbmvgxk-d7shbmvgxk.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\7rulos19hz-{0}-ausgxo2sd3-ausgxo2sd3.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\w14094r8vx-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\m5utv86cte-{0}-cosvhxvwiu-cosvhxvwiu.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\gj69subd1h-{0}-ub07r2b239-ub07r2b239.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\fjslaqt0oj-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\pj4l0b31qe-{0}-b7pk76d08c-b7pk76d08c.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\gvr9hcq0ox-{0}-fsbi9cje9m-fsbi9cje9m.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\y6fvz8x1mr-{0}-rzd6atqjts-rzd6atqjts.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\ujsbbr0yx5-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\frez8vc1dp-{0}-dxx9fxp4il-dxx9fxp4il.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\57g2da6fj7-{0}-jd9uben2k1-jd9uben2k1.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\jtfpyjidw5-{0}-khv3u5hwcm-khv3u5hwcm.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\peebrem4xi-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\vm12i00pgk-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\itif4gucbk-{0}-c2oey78nd0-c2oey78nd0.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\sm2i7sf7cm-{0}-tdbxkamptv-tdbxkamptv.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\n6lle3ihqp-{0}-j5mq2jizvt-j5mq2jizvt.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\a5t5uif1jm-{0}-06098lyss8-06098lyss8.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\g9dn33lz96-{0}-nvvlpmu67g-nvvlpmu67g.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\0j28j87cr2-{0}-s35ty4nyc5-s35ty4nyc5.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\5fnx9zcgpp-{0}-pj5nd1wqec-pj5nd1wqec.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\qlwfky0t8k-{0}-46ein0sx1k-46ein0sx1k.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\dc4mj87rtf-{0}-v0zj4ognzu-v0zj4ognzu.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\h8tuh6kh2x-{0}-37tfw0ft22-37tfw0ft22.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\lcb2wi7mpe-{0}-hrwsygsryq-hrwsygsryq.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\uuwp5xmuyd-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\d04h4y0gj1-{0}-ft3s53vfgj-ft3s53vfgj.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\udxx7u3hrf-{0}-6cfz1n2cew-6cfz1n2cew.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\j7h9zm5v6f-{0}-6pdc2jztkx-6pdc2jztkx.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\fepzafqurf-{0}-493y06b0oq-493y06b0oq.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\4snckpgra4-{0}-iovd86k7lj-iovd86k7lj.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\o2q8we9f6o-{0}-vr1egmr9el-vr1egmr9el.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\bxqn9k1vap-{0}-kbrnm935zg-kbrnm935zg.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\l4x3o5zov8-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\29yfb5t6c5-{0}-y7v9cxd14o-y7v9cxd14o.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\8ep9ufo8w6-{0}-notf2xhcfb-notf2xhcfb.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\v2rnm2y2dj-{0}-h1s4sie4z3-h1s4sie4z3.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\djbtk7g46p-{0}-63fj8s7r0e-63fj8s7r0e.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\mo8yday8lj-{0}-0j3bgjxly4-0j3bgjxly4.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\0hlpzf9uvk-{0}-47otxtyo56-47otxtyo56.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\m5zbaouae1-{0}-4v8eqarkd7-4v8eqarkd7.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\3k3go9p8mk-{0}-356vix0kms-356vix0kms.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\zizdna6mw2-{0}-83jwlth58m-83jwlth58m.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\nsjua0s0ef-{0}-mrlpezrjn3-mrlpezrjn3.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\iykgcn6if3-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\16irnukk77-{0}-ag7o75518u-ag7o75518u.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\fem9nyv28i-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\nmfyatg0sg-{0}-0i3buxo5is-0i3buxo5is.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\kmy3t4rud7-{0}-o1o13a6vjx-o1o13a6vjx.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\ftpba891mx-{0}-ttgo8qnofa-ttgo8qnofa.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\zpb2zvfxlz-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\4vr1cygcdj-{0}-muycvpuwrr-muycvpuwrr.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\wdkwcwewww-{0}-87fc7y1x7t-87fc7y1x7t.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\etu8yg6sy7-{0}-mlv21k5csn-mlv21k5csn.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\xlmbrhy50i-{0}-wnlcgotefo-wnlcgotefo.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\compressed\erax0edz9s-{0}-wnlcgotefo-wnlcgotefo.gz
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\staticwebassets.build.json
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\staticwebassets.build.json.cache
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\staticwebassets.development.json
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\swae.build.ex.cache
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.H.B9ED223C.Up2Date
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\refint\Dreams.HR.PL.dll
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.pdb
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\Dreams.HR.PL.genruntimeconfig.cache
+E:\Dreams.HR Solution\Dreams.HR.PL\obj\Debug\net10.0\ref\Dreams.HR.PL.dll

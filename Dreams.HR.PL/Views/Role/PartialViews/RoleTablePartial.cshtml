@@ -1,0 +1,36 @@
+﻿@model IEnumerable<RoleViewModel>
+
+@if (Model.Any())
+{
+    <div class="table-responsive">
+        <table class="table table-striped table-hover align-middle text-center table-bordered">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Role Name</th>
+                    <th>Manage Users</th>
+                    <th>Details</th>
+                    <th>Update</th>
+                    <th>Delete</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var role in Model)
+                {
+                    <tr>
+                        <td>@role.Id</td>
+                        <td>@role.RoleName</td>
+                        <td><a asp-action="AddOrRemoveUser" asp-route-roleId="@role.Id" class="btn btn-outline-primary">Manage Users</a></td>
+                        <partial name="ButtonsPartialView" model="@role.Id" />
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+else
+{
+    <div class="alert alert-danger text-center">
+        No Roles Found
+    </div>
+}
